@@ -1,10 +1,29 @@
+# ⚠️ This repository is replaced by [nrf52_thread_sensortag](https://github.com/HomeSmartMesh/nrf52_thread_sensortag)
+
+**`nRF52_Mesh` is no longer maintained.** Its successor is the Thread Sensor Tag, a new nRF52840 design that uses Thread instead of the custom RF mesh. It is not a drop-in replacement: the new firmware does not run on the nRF52832 boards from this repository.
+
+## Where to find things now
+
+| In this repository | Successor |
+|---|---|
+| `applications/01_sensortag` | [`firmware/app/`](https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/firmware/app) |
+| `boards/nrf52_sensortag` | [`hardware/`](https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/hardware) (PCB) and [`firmware/boards/hsm/sensortag/`](https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/firmware/boards/hsm/sensortag) (board definition) |
+| Sensor data to MQTT and Grafana | [Home Assistant integration](https://github.com/HomeSmartMesh/nrf52_thread_sensortag/tree/main/custom_components/thread_sensortag) |
+| `raspi/` server scripts | [home-automation](https://github.com/HomeSmartMesh/home-automation) (formerly `raspi`) |
+
+The custom RF mesh protocol, the dongles and the other applications have no successor there. They remain here for reference.
+
+---
+
+*The original README follows.*
+
 # Discussions
 get support, give feedback or simply chat to brainstorm about ideas right here on github with s special forum for this project
 
 https://github.com/nRFMesh/nRF52_Mesh/discussions
 
 # New repo nRF52 Zephyr Mesh Ultrawideband
-this repo is in hybernation mode and based on the nRF-SDK, new development targetting openthread on nRF52840 sensor tag based on nRF-Connect/Zephyr is ongoing on this repo https://github.com/HomeSmartMesh/sdk-hsm-sensortag
+this repo is in hybernation mode, new development is ongoing on https://github.com/HomeSmartMesh/nrf52_thread_sensortag
 
 # Features
 <img src="./images/nRF52-features.png">
